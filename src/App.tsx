@@ -4,13 +4,15 @@ import ArrowFunctionalComponent from "./components/ArrowFunctionalComponent.tsx"
 import ArrowFunctionalComponentWithProps from "./components/ArrowFunctionalComponentWithProps.tsx";
 import ArrowFunctionalComponentWithPropsType from "./components/ArrowFunctionalComponentWithPropsType.tsx";
 import Card from "./components/Card.tsx";
-import Layout from "@/components/Layout.tsx";
+import LayoutWithTitle from "@/components/LayoutWithTitle.tsx";
+// import Layout from "@/components/Layout.tsx";
 
 function App() {
 
   return (
     <>
-      <Layout>
+      {/*<Layout>*/}
+      <LayoutWithTitle pageTitle="Home Page">
         <ClassComponent />
         <FunctionalComponent />
         <ArrowFunctionalComponent />
@@ -35,7 +37,8 @@ function App() {
         >
           <p>This is a Component Composition</p>
         </Card>
-      </Layout>
+      </LayoutWithTitle>
+      {/*</Layout>*/}
     </>
   )
 }
