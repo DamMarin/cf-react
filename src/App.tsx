@@ -27,6 +27,8 @@ import StopWatch from "@/components/StopWatch.tsx";
 import ChatBot from "@/components/ChatBot.tsx";
 import LoginForm from "@/components/LoginForm.tsx";
 import PreviousValue from "@/components/PreviousValue.tsx";
+import {Route, Routes} from "react-router";
+import HomePage from "@/pages/HomePage.tsx";
 // import Layout from "@/components/Layout.tsx";
 
 function App() {
@@ -34,7 +36,7 @@ function App() {
   return (
     <>
       {/*<Layout>*/}
-      <LayoutWithTitle pageTitle="Home Page">
+      {/*<LayoutWithTitle pageTitle="Home Page">*/}
         {/*<ClassComponent />*/}
         {/*<FunctionalComponent />*/}
         {/*<ArrowFunctionalComponent />*/}
@@ -80,25 +82,21 @@ function App() {
 
         {/*<WindowsSize/>*/}
 
-
         {/*<FocusInput/>*/}
         {/*<CounterWithRef/>*/}
         {/*<StopWatch/>*/}
         {/*<ChatBot/>*/}
         {/*<LoginForm/>*/}
-        <PreviousValue/>
+        {/*<PreviousValue/>*/}
 
-
-
-
-
-
-
-
-
-
-      </LayoutWithTitle>
+      {/*</LayoutWithTitle>*/}
       {/*</Layout>*/}
+
+      <Routes>
+        <Route path="/" element={<HomePage/>} />
+        <Route path="timer" element={<Timer/>} />
+      </Routes>
+
     </>
   )
 }
